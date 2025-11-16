@@ -96,6 +96,18 @@ Animations should be subtle and purposeful, enhancing the user experience withou
 - **Spacing**: Consistent use of Tailwind spacing scale (px-4, py-20, gap-8, etc.) with generous whitespace
 - **Mobile**: Stack layouts vertically on mobile, increase touch target sizes, adjust typography scale
 
+## Deployment
+
+The site is configured for automatic deployment to GitHub Pages at **regulaintegra.com**.
+
+- **Platform**: GitHub Pages with custom domain
+- **Build Tool**: Vite (configured with base path `/`)
+- **Workflow**: Automatic deployment on push to main branch via GitHub Actions
+- **DNS**: Custom domain configured via CNAME record
+- **Build Output**: Static files in `dist` directory
+
+See `DEPLOYMENT.md` for detailed setup instructions.
+
 
 
 
