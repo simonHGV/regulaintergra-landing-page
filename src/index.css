@@ -36,9 +36,9 @@
   --destructive: oklch(0.62 0.16 15);
   --destructive-foreground: oklch(0.98 0.015 320);
 
-  --border: oklch(0.85 0.06 320);
-  --input: oklch(0.85 0.06 320);
-  --ring: oklch(0.68 0.14 340);
+  --border: oklch(70.9% 0.01 56.259);
+  --input: oklch(55.3% 0.013 58.071);
+  --ring: oklch(70.9% 0.01 56.259);
 
   --radius: 1rem;
 
