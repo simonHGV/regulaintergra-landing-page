@@ -1,11 +1,11 @@
 # Planning Guide
 
-A professional landing page showcasing a consultancy company that empowers businesses to scale through modern tool integration and strategic technology adoption.
+**Experience Qualities**: 
 
 **Experience Qualities**: 
-1. **Professional** - Projects credibility and expertise through clean design and authoritative messaging
-2. **Forward-thinking** - Conveys innovation and modern approach through contemporary visual language
-3. **Trustworthy** - Establishes confidence through balanced layout and clear value communication
+  - This is primarily an informational landing page designed to present the consultancy's value propositi
+## Essential Features
+### Hero Section
 
 **Complexity Level**: Content Showcase (information-focused)
   - This is primarily an informational landing page designed to present the consultancy's value proposition, services, and credibility without complex interactions or state management.
@@ -16,24 +16,24 @@ A professional landing page showcasing a consultancy company that empowers busin
 - **Functionality**: Displays company name, tagline, and primary value proposition with a compelling call-to-action
 - **Purpose**: Immediately communicate what the company does and capture visitor interest
 - **Trigger**: Page load
-- **Progression**: Visitor lands on page → Reads headline and subheadline → Understands value proposition → Sees CTA button
-- **Success criteria**: Clear, compelling message visible above the fold that communicates the core business value
+- **Functionality**: Displays placeholder metrics, testimonial quotes, or trust badges
+- **Trigger**: Visitor scrolls to trust section
 
-### Services Overview
-- **Functionality**: Showcases 3-4 key service areas with icons and brief descriptions
-- **Purpose**: Help visitors understand specific ways the consultancy can help their business
-- **Trigger**: Visitor scrolls past hero section
-- **Progression**: Visitor scrolls → Views service cards → Reads service descriptions → Understands offerings
-- **Success criteria**: Each service clearly explained with visual hierarchy and scannable format
+### Footer with Place
+- **Purpose**: Provide expected navigation structure and professional finish to the pa
+- **Progression**: Visitor reaches footer → Sees available links → Notes contact options for 
 
-### Value Proposition Section
-- **Functionality**: Highlights key benefits and outcomes clients can expect
-- **Purpose**: Convert interest into consideration by articulating tangible business value
-- **Trigger**: Continued scrolling through page
-- **Progression**: Visitor continues down page → Sees benefit statements → Understands ROI potential → Builds confidence
-- **Success criteria**: 3-4 compelling benefit statements that resonate with target audience pain points
+- **Mobile responsiveness**: Full responsive design ensuring readability on all screen sizes with stacked lay
+- **Missing images**: Use abstract geometric shapes or gradients instead of requiring external im
 
-### Social Proof/Trust Indicators
+The design should feel profes
+## Color Selection
+
+- **Secondary Colors**: Slate gray (oklch(0.35 
+- **Foreground/Background Pairings**:
+  - Primary (Deep blue oklch(0.45 0.15 250)): White text (oklch(0.99 0 0)) - Ratio 8.2:1 ✓
+
+
 - **Functionality**: Displays placeholder metrics, testimonial quotes, or trust badges
 - **Purpose**: Build credibility and reduce friction in decision-making process
 - **Trigger**: Visitor scrolls to trust section
@@ -70,55 +70,55 @@ Complementary (opposite colors) - Using a professional blue paired with warm acc
   - Card (White oklch(0.99 0 0)): Dark text (oklch(0.20 0.02 250)) - Ratio 14.3:1 ✓
 
 ## Font Selection
-Typography should balance professionalism with approachability, using a clean sans-serif system that conveys modern business credibility.
 
-- **Typographic Hierarchy**:
-  - H1 (Hero headline): Inter Bold / 48px (mobile: 32px) / -0.02em letter spacing / line-height 1.1
-  - H2 (Section titles): Inter Semibold / 36px (mobile: 28px) / -0.01em letter spacing / line-height 1.2
-  - H3 (Service/feature titles): Inter Semibold / 24px (mobile: 20px) / normal letter spacing / line-height 1.3
-  - Body (Descriptions): Inter Regular / 18px (mobile: 16px) / normal letter spacing / line-height 1.6
-  - Small (Footer/metadata): Inter Regular / 14px / normal letter spacing / line-height 1.5
 
-## Animations
-Animations should be subtle and purposeful—primarily serving to guide attention and add polish during scroll interactions. The overall feel should be smooth and professional, not playful or attention-seeking.
 
-- **Purposeful Meaning**: Gentle fade-ins and subtle slide-ups on scroll reinforce the forward-thinking, progressive nature of the consultancy while maintaining professional restraint
-- **Hierarchy of Movement**: Hero section elements (headline, subheadline, CTA) receive priority with staggered entrance animations; service cards animate in as they enter viewport; footer remains static
 
-## Component Selection
 
-- **Components**: 
-  - Button (shadcn) - Primary CTA with custom sizing for hero section
-  - Card (shadcn) - Service offerings with custom hover states showing subtle elevation
-  - Badge (shadcn) - For service tags or trust indicators
-  - Separator (shadcn) - Between major sections for visual breathing room
-  
-- **Customizations**: 
-  - Custom hero section with gradient background overlay
-  - Custom service grid using Tailwind grid with responsive columns
-  - Custom stats/metrics component with large numbers and descriptive labels
-  - Geometric decorative elements (circles, lines) using pure CSS/Tailwind
 
-- **States**: 
-  - Buttons: Default state with solid background, hover with subtle scale (1.02) and shadow increase, active with scale (0.98)
-  - Cards: Default with subtle shadow, hover with elevated shadow and slight upward transform (-2px)
-  - Links: Default with underline-offset, hover with color shift to accent
 
-- **Icon Selection**: 
-  - Gear (settings) for Integration Services
-  - TrendUp (chart) for Scaling/Growth Services  
-  - Lightbulb for Strategy/Consulting
-  - ArrowRight for CTAs and navigation hints
-  - CheckCircle for benefits/value props
 
-- **Spacing**: 
-  - Section padding: py-20 (mobile: py-12)
-  - Container max-width: max-w-7xl
-  - Inter-element spacing: gap-8 for cards, gap-6 for text blocks
-  - Consistent horizontal padding: px-6 (mobile: px-4)
 
-- **Mobile**: 
-  - Hero: Stack headline and CTA vertically, reduce font sizes
-  - Services: Single column on mobile (grid-cols-1), 2 cols on tablet (md:grid-cols-2), 3 cols on desktop (lg:grid-cols-3)
-  - Stats: Stack vertically on mobile with full width, horizontal on tablet+
-  - Footer: Stack footer sections vertically on mobile
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
