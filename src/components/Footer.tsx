@@ -6,7 +6,7 @@ export function Footer() {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div className="md:col-span-2">
-            <h3 className="text-2xl font-bold mb-4">ScaleForce Consulting</h3>
+            <h3 className="text-2xl font-bold mb-4">RegulaIntegra</h3>
             <p className="text-secondary-foreground/80 leading-relaxed max-w-md">
               Empowering businesses to reach their full potential through strategic
               technology integration and modern tools.
@@ -69,7 +69,7 @@ export function Footer() {
         <Separator className="my-8 bg-secondary-foreground/20" />
 
         <div className="flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-secondary-foreground/70">
-          <p>© 2024 ScaleForce Consulting. All rights reserved.</p>
+          <p>© 2024 RegulaIntegra. All rights reserved.</p>
           <div className="flex gap-6">
             <a href="#" className="hover:text-accent transition-colors">
               Privacy Policy

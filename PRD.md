@@ -1,11 +1,11 @@
 # Planning Guide
 
-**Experience Qualities**: 
+RegulaIntegra is a consultancy landing page that helps businesses integrate with modern tools to scale their business capabilities.
 
 **Experience Qualities**: 
-  - This is primarily an informational landing page designed to present the consultancy's value propositi
-## Essential Features
-### Hero Section
+  1. **Professional** - Conveys expertise and credibility through clean, structured design
+  2. **Modern** - Showcases contemporary approach to business integration and technology
+  3. **Approachable** - Balances corporate professionalism with warmth and accessibility
 
 **Complexity Level**: Content Showcase (information-focused)
   - This is primarily an informational landing page designed to present the consultancy's value proposition, services, and credibility without complex interactions or state management.
@@ -16,29 +16,29 @@
 - **Functionality**: Displays company name, tagline, and primary value proposition with a compelling call-to-action
 - **Purpose**: Immediately communicate what the company does and capture visitor interest
 - **Trigger**: Page load
-- **Functionality**: Displays placeholder metrics, testimonial quotes, or trust badges
-- **Trigger**: Visitor scrolls to trust section
+- **Progression**: Visitor lands on page → Reads value proposition → Understands core offering → Clicks CTA
+- **Success criteria**: Clear, compelling headline with obvious next steps
 
-### Footer with Place
-- **Purpose**: Provide expected navigation structure and professional finish to the pa
-- **Progression**: Visitor reaches footer → Sees available links → Notes contact options for 
+### Services Section
+- **Functionality**: Displays grid of service offerings with icons and descriptions
+- **Purpose**: Detail the specific ways RegulaIntegra helps businesses
+- **Trigger**: Visitor scrolls down from hero
+- **Progression**: Visitor browses services → Understands capabilities → Identifies relevant solutions
+- **Success criteria**: Six clearly differentiated services with descriptive copy
 
-- **Mobile responsiveness**: Full responsive design ensuring readability on all screen sizes with stacked lay
-- **Missing images**: Use abstract geometric shapes or gradients instead of requiring external im
+### Value Proposition Section
+- **Functionality**: Explains why partner with RegulaIntegra through benefits list
+- **Purpose**: Build credibility and differentiate from competitors
+- **Trigger**: Visitor scrolls to mid-page
+- **Progression**: Visitor reads benefits → Understands unique value → Builds trust
+- **Success criteria**: Clear articulation of business benefits with checkmark visual hierarchy
 
-The design should feel profes
-## Color Selection
-
-- **Secondary Colors**: Slate gray (oklch(0.35 
-- **Foreground/Background Pairings**:
-  - Primary (Deep blue oklch(0.45 0.15 250)): White text (oklch(0.99 0 0)) - Ratio 8.2:1 ✓
-
-
-- **Functionality**: Displays placeholder metrics, testimonial quotes, or trust badges
-- **Purpose**: Build credibility and reduce friction in decision-making process
-- **Trigger**: Visitor scrolls to trust section
-- **Progression**: Visitor views section → Sees success metrics/testimonials → Gains confidence → Moves toward conversion
-- **Success criteria**: Authentic-feeling social proof elements that reinforce expertise
+### Stats Section
+- **Functionality**: Displays key metrics and achievements
+- **Purpose**: Build credibility through social proof
+- **Trigger**: Visitor scrolls to stats section
+- **Progression**: Visitor views metrics → Gains confidence → Moves toward conversion
+- **Success criteria**: Prominent display of impressive statistics
 
 ### Footer with Placeholder Links
 - **Functionality**: Contains company info and placeholder navigation for future contact/about pages
@@ -70,6 +70,31 @@ Complementary (opposite colors) - Using a professional blue paired with warm acc
   - Card (White oklch(0.99 0 0)): Dark text (oklch(0.20 0.02 250)) - Ratio 14.3:1 ✓
 
 ## Font Selection
+Typefaces should balance professionalism with personality, using Quicksand for headers (rounded, friendly), Alegreya for body text (readable, elegant), and JetBrains Mono for technical elements.
+
+- **Typographic Hierarchy**: 
+  - H1 (Hero Title): Quicksand Bold/48-60px/tight tracking
+  - H2 (Section Headers): Quicksand Bold/36-48px/normal tracking  
+  - H3 (Card Titles): Quicksand Semibold/20-24px/normal tracking
+  - Body Text: Alegreya Regular/16-18px/relaxed line height
+  - Captions: Alegreya Regular/14-16px/normal line height
+
+## Animations
+Animations should be subtle and purposeful, enhancing the user experience without drawing attention to themselves. Motion reinforces the modern, polished nature of the brand.
+
+- **Purposeful Meaning**: Gentle fade-ins and slide-ups on scroll communicate polish and guide attention down the page
+- **Hierarchy of Movement**: Hero elements animate first to establish presence, followed by cards and content as they enter viewport
+
+## Component Selection
+- **Components**: 
+  - Button (shadcn) - Primary CTAs with hover states and scale transforms
+  - Card (shadcn) - Service offerings with subtle hover lift effects
+  - Separator (shadcn) - Footer divider for visual organization
+- **Customizations**: Gradient backgrounds for hero section using Tailwind utilities
+- **States**: Buttons scale on hover (1.05x) and press (0.95x), Cards lift on hover with shadow increase
+- **Icon Selection**: Phosphor Icons with duotone weight for visual interest (Gear, TrendUp, Lightbulb, Rocket, CloudArrowUp, ChartLine, CheckCircle, ArrowRight)
+- **Spacing**: Consistent use of Tailwind spacing scale (px-4, py-20, gap-8, etc.) with generous whitespace
+- **Mobile**: Stack layouts vertically on mobile, increase touch target sizes, adjust typography scale
 
 
 
